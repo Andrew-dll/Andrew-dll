@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Andrew-dll / Andriushka.exe</title>
+  <desc id="desc">PlayStation exploit research, reverse engineering and low-level systems</desc>
+  <defs>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+    </style>
+  </defs>
+  <rect width="1200" height="300" rx="14" fill="#0D1117"/>
+  <rect x="0.5" y="0.5" width="1199" height="299" rx="14" fill="none" stroke="#30363D"/>
+  <text class="mono" x="56" y="62" font-size="16" fill="#8B949E"><tspan fill="#F0883E">andrew@ps5</tspan><tspan>:~$ whoami</tspan></text>
+  <text class="mono" x="56" y="128" font-size="62" font-weight="700" letter-spacing="2" fill="#E6EDF3">ANDREW-DLL</text>
+  <text class="mono" x="58" y="168" font-size="24" font-weight="600" letter-spacing="1" fill="#F0883E">ANDRIUSHKA.EXE</text>
+  <text class="mono" x="58" y="214" font-size="13.5" fill="#8B949E">PLAYSTATION EXPLOIT RESEARCH / REVERSE ENGINEERING / LOW-LEVEL SYSTEMS</text>
+  <rect x="820" y="52" width="324" height="196" rx="8" fill="#161B22" stroke="#30363D"/>
+  <text class="mono" x="844" y="84" font-size="13" font-weight="700" fill="#F0883E">[ PROFILE ]</text>
+  <text class="mono" x="844" y="116" font-size="13" fill="#8B949E">user      <tspan fill="#E6EDF3">andrew-dll</tspan></text>
+  <text class="mono" x="844" y="140" font-size="13" fill="#8B949E">alias     <tspan fill="#E6EDF3">andriushka.exe</tspan></text>
+  <text class="mono" x="844" y="164" font-size="13" fill="#8B949E">focus     <tspan fill="#E6EDF3">ps5 / webkit / low-level</tspan></text>
+  <text class="mono" x="844" y="188" font-size="13" fill="#8B949E">firmware  <tspan fill="#E6EDF3">13.60 | 14.00 | 14.10</tspan></text>
+  <line x1="844" y1="210" x2="1120" y2="210" stroke="#30363D"/>
+  <text class="mono" x="844" y="230" font-size="12" fill="#6E7681">read the binary. follow the data.</text>
+</svg>
