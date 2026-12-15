@@ -9,14 +9,14 @@
     <img src="https://img.shields.io/badge/GitHub-Andrew--dll-111111?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
   <a href="https://github.com/xS3Cx/AniketosHEN">
-    <img src="https://img.shields.io/badge/Project-AniketosHEN-F0883E?style=for-the-badge&logo=playstation&logoColor=111111" alt="AniketosHEN" />
+    <img src="https://img.shields.io/badge/Project-AniketosHEN-E10E26?style=for-the-badge&logo=playstation&logoColor=111111" alt="AniketosHEN" />
   </a>
   <a href="https://github.com/Andrew-dll/aniketos-setup">
-    <img src="https://img.shields.io/badge/Project-Aniketos%20Setup-F0883E?style=for-the-badge&logo=playstation&logoColor=111111" alt="Aniketos Setup" />
+    <img src="https://img.shields.io/badge/Project-Aniketos%20Setup-E10E26?style=for-the-badge&logo=playstation&logoColor=111111" alt="Aniketos Setup" />
   </a>
 </p>
 
-<img src="https://komarev.com/ghpvc/?username=Andrew-dll&style=flat-square&color=F0883E&label=PROFILE+VIEWS" alt="Profile views" />
+<img src="https://komarev.com/ghpvc/?username=Andrew-dll&style=flat-square&color=E10E26&label=PROFILE+VIEWS" alt="Profile views" />
 
 </div>
 
@@ -27,7 +27,7 @@
 ```text
 Andrew-dll / Andriushka.exe
 > PS5 exploit development and reverse engineering
-> WebKit userland research on firmware 13.60 to 14.10
+> WebKit userland research on firmware 13.60 to 14.40
 > Low-level systems, debugging and custom tooling
 > Discord plugins and translation tooling
 ```
@@ -89,14 +89,14 @@ C, C++, Rust and Python tooling for networking, payload handling and automation 
   <a href="https://github.com/Andrew-dll/galberik-userland"><b>galberik-userland</b></a>
 </td>
 <td>
-  Userland-only WebKit exploit for the PS5 User's Guide WebView on firmware 13.60 through 14.10, with firmware-specific offsets and heap calibrations.
+  Userland-only WebKit exploit for the PS5 User's Guide WebView on firmware 13.60 through 14.40, with firmware-specific offsets and heap calibrations.
 </td>
 <td align="center">
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111111" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
 </td>
 <td align="center">
-  <img src="https://img.shields.io/badge/PS5_Exploit-F0883E?style=flat-square&labelColor=111111" />
+  <img src="https://img.shields.io/badge/PS5_Exploit-E10E26?style=flat-square&labelColor=111111" />
 </td>
 </tr>
 
@@ -111,7 +111,7 @@ C, C++, Rust and Python tooling for networking, payload handling and automation 
   <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" />
 </td>
 <td align="center">
-  <img src="https://img.shields.io/badge/PS5_HEN-F0883E?style=flat-square&labelColor=111111" />
+  <img src="https://img.shields.io/badge/PS5_HEN-E10E26?style=flat-square&labelColor=111111" />
 </td>
 </tr>
 
@@ -151,17 +151,17 @@ C, C++, Rust and Python tooling for networking, payload handling and automation 
 
 <img src="https://img.shields.io/badge/Windows-0078D4?style=for-the-badge&logo=windows11&logoColor=white" />
 <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=111111" />
-<img src="https://img.shields.io/badge/WSL-F0883E?style=for-the-badge&logo=linux&logoColor=111111" />
+<img src="https://img.shields.io/badge/WSL-E10E26?style=for-the-badge&logo=linux&logoColor=111111" />
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
 <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
 <img src="https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white" />
 
 ### Reverse Engineering
 
-<img src="https://img.shields.io/badge/IDA_Pro-111111?style=for-the-badge&logoColor=F0883E" />
-<img src="https://img.shields.io/badge/Ghidra-111111?style=for-the-badge&logoColor=F0883E" />
-<img src="https://img.shields.io/badge/PS5_Payload_SDK-111111?style=for-the-badge&logoColor=F0883E" />
-<img src="https://img.shields.io/badge/WebKit-111111?style=for-the-badge&logo=webkit&logoColor=F0883E" />
+<img src="https://img.shields.io/badge/IDA_Pro-111111?style=for-the-badge&logoColor=E10E26" />
+<img src="https://img.shields.io/badge/Ghidra-111111?style=for-the-badge&logoColor=E10E26" />
+<img src="https://img.shields.io/badge/PS5_Payload_SDK-111111?style=for-the-badge&logoColor=E10E26" />
+<img src="https://img.shields.io/badge/WebKit-111111?style=for-the-badge&logo=webkit&logoColor=E10E26" />
 
 </div>
 
@@ -171,8 +171,8 @@ C, C++, Rust and Python tooling for networking, payload handling and automation 
 
 <div align="center">
 
-<img src="https://img.shields.io/github/followers/Andrew-dll?style=for-the-badge&color=F0883E&labelColor=111111&logo=github&logoColor=white&label=Followers" alt="GitHub followers" />
-<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FAndrew-dll&query=%24.public_repos&style=for-the-badge&color=F0883E&labelColor=111111&logo=github&logoColor=white&label=Public%20Repos" alt="Public repositories" />
+<img src="https://img.shields.io/github/followers/Andrew-dll?style=for-the-badge&color=E10E26&labelColor=111111&logo=github&logoColor=white&label=Followers" alt="GitHub followers" />
+<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FAndrew-dll&query=%24.public_repos&style=for-the-badge&color=E10E26&labelColor=111111&logo=github&logoColor=white&label=Public%20Repos" alt="Public repositories" />
 
 </div>
 
