@@ -86,21 +86,6 @@ C, C++, Rust and Python tooling for networking, payload handling and automation 
 
 <tr>
 <td>
-  <a href="https://github.com/xS3Cx/AniketosHEN"><b>AniketosHEN</b></a>
-</td>
-<td>
-  All-in-one PS5 HEN and Toolbox. Contributor on HEN Update Manager, Y2JB Launcher, Connect, Payload Manager and related features.
-</td>
-<td align="center">
-  <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" />
-</td>
-<td align="center">
-  <img src="https://img.shields.io/badge/PS5_HEN-F0883E?style=flat-square&labelColor=111111" />
-</td>
-</tr>
-
-<tr>
-<td>
   <a href="https://github.com/Andrew-dll/galberik-userland"><b>galberik-userland</b></a>
 </td>
 <td>
@@ -117,61 +102,16 @@ C, C++, Rust and Python tooling for networking, payload handling and automation 
 
 <tr>
 <td>
-  <a href="https://github.com/Andrew-dll/LiveTranslator"><b>LiveTranslator</b></a>
+  <a href="https://github.com/xS3Cx/AniketosHEN"><b>AniketosHEN</b></a>
 </td>
 <td>
-  Vencord plugin for automatic Discord message translation: translates outgoing messages and shows incoming translations in place, with per-channel modes and a searchable language picker.
+  All-in-one PS5 HEN and Toolbox. Contributor on HEN Update Manager, Y2JB Launcher, Connect, Payload Manager and related features.
 </td>
 <td align="center">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" />
 </td>
 <td align="center">
-  <img src="https://img.shields.io/badge/Discord_Plugin-F0883E?style=flat-square&labelColor=111111" />
-</td>
-</tr>
-
-<tr>
-<td>
-  <a href="https://github.com/Andrew-dll/LiveTranslator-Sunbird"><b>LiveTranslator-Sunbird</b></a>
-</td>
-<td>
-  Incoming message translation plugin for Sunbird, built as a Rust/WASM port of LiveTranslator using Sunbird's message store API.
-</td>
-<td align="center">
-  <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" />
-</td>
-<td align="center">
-  <img src="https://img.shields.io/badge/Sunbird_Plugin-F0883E?style=flat-square&labelColor=111111" />
-</td>
-</tr>
-
-<tr>
-<td>
-  <a href="https://github.com/Andrew-dll/aniketos-setup"><b>Aniketos Setup</b></a>
-</td>
-<td>
-  Setup payload and signed download0 assets for the Aniketos HEN and Y2JB Launcher installation flow.
-</td>
-<td align="center">
-  <img src="https://img.shields.io/badge/Payload-6E7681?style=flat-square&labelColor=111111" />
-</td>
-<td align="center">
-  <img src="https://img.shields.io/badge/PS5_Launcher-F0883E?style=flat-square&labelColor=111111" />
-</td>
-</tr>
-
-<tr>
-<td>
-  <a href="https://github.com/Andrew-dll/wrld-plugin-store"><b>WRLD Plugin Store</b></a>
-</td>
-<td>
-  Binary-only plugin catalog for Minecraft PS4 (CUSA00265) 1.02, with versioned icons and SHA-256 metadata in catalog.xml.
-</td>
-<td align="center">
-  <img src="https://img.shields.io/badge/XML-0B5394?style=flat-square&logoColor=white" />
-</td>
-<td align="center">
-  <img src="https://img.shields.io/badge/Plugin_Catalog-F0883E?style=flat-square&labelColor=111111" />
+  <img src="https://img.shields.io/badge/PS5_HEN-F0883E?style=flat-square&labelColor=111111" />
 </td>
 </tr>
 
@@ -184,6 +124,10 @@ C, C++, Rust and Python tooling for networking, payload handling and automation 
 
 | Project | Stack | Description |
 |---|---|---|
+| [**LiveTranslator**](https://github.com/Andrew-dll/LiveTranslator) | TypeScript | Vencord plugin for automatic Discord message translation: translates outgoing messages and shows incoming translations in place, with per-channel modes and a searchable language picker. |
+| [**LiveTranslator-Sunbird**](https://github.com/Andrew-dll/LiveTranslator-Sunbird) | Rust | Incoming message translation plugin for Sunbird, built as a Rust/WASM port of LiveTranslator using Sunbird's message store API. |
+| [**Aniketos Setup**](https://github.com/Andrew-dll/aniketos-setup) | Payload | Setup payload and signed download0 assets for the Aniketos HEN and Y2JB Launcher installation flow. |
+| [**WRLD Plugin Store**](https://github.com/Andrew-dll/wrld-plugin-store) | XML | Binary-only plugin catalog for Minecraft PS4 (CUSA00265) 1.02, with versioned icons and SHA-256 metadata in catalog.xml. |
 | [**tcp-socket-bridge**](https://github.com/Andrew-dll/tcp-socket-bridge) | Python | Bidirectional client-server TCP socket project with technical documentation on transport-layer behavior. |
 
 </details>
