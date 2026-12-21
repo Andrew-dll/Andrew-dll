@@ -102,7 +102,7 @@ C, C++, Rust and Python tooling for networking, payload handling and automation 
 
 <tr>
 <td>
-  <a href="https://github.com/xS3Cx/AniketosHEN"><b>AniketosHEN</b></a>
+  <a href="https://github.com/Andrew-dll/AniketosHEN_2.0"><b>AniketosHEN</b></a>
 </td>
 <td>
   All-in-one PS5 HEN and Toolbox. Contributor on HEN Update Manager, Y2JB Launcher, Connect, Payload Manager and related features.
