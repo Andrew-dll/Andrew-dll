@@ -204,7 +204,7 @@ C, C++, Rust and Python tooling for networking, payload handling and automation 
 
 <div align="center">
 
-### `> find the flaw, file the duplicate.`
+### `> find the flaw, become report #4193642.`
 
 <sub>PlayStation research — already reported on HackerOne.</sub>
 
