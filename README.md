@@ -204,8 +204,8 @@ C, C++, Rust and Python tooling for networking, payload handling and automation 
 
 <div align="center">
 
-### `> read the binary, follow the data.`
+### `> find the flaw, keep the process alive.`
 
-<sub>Low-level systems and PlayStation research, built one offset at a time.</sub>
+<sub>PlayStation research, from memory corruption to clean return.</sub>
 
 </div>
