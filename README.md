@@ -22,11 +22,12 @@
 Andrew-dll / Andriushka.exe
 > PS5 exploit development and reverse engineering
 > WebKit userland research on firmware 13.60 to 14.42
+> Author of galberik and galberik 2.0
 > Low-level systems, debugging and custom tooling
 > Discord plugins and translation tooling
 ```
 
-I work on PlayStation 5 userland research, reverse engineering and low-level software. I contribute to AniketosHEN and maintain the Aniketos Setup payload and Y2JB launcher assets.
+I work on PlayStation 5 userland research, reverse engineering and low-level software. I maintain galberik and galberik 2.0, contribute to AniketosHEN and AniketosHEN 2.0, and maintain the Aniketos Setup payload and Y2JB launcher assets.
 
 ---
 
