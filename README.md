@@ -1,12 +1,18 @@
 <div align="center">
 
-<img src="./assets/banner.svg" width="900" alt="Andrew-dll / Andriushka.exe" />
+<img src="./assets/banner.png" width="900" alt="Galberik 2.0" />
 
 ### PlayStation Exploit Development · Reverse Engineering · Low-Level Systems
 
 <p>
   <a href="https://github.com/Andrew-dll">
     <img src="https://img.shields.io/badge/GitHub-Andrew--dll-111111?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://github.com/Andrew-dll/galberik-userland">
+    <img src="https://img.shields.io/badge/Project-galberik-E10E26?style=for-the-badge&logo=playstation&logoColor=111111" alt="galberik" />
+  </a>
+  <a href="https://github.com/Andrew-dll/galberik-userland-2.0">
+    <img src="https://img.shields.io/badge/Project-galberik%202.0-E10E26?style=for-the-badge&logo=playstation&logoColor=111111" alt="galberik 2.0" />
   </a>
   <a href="https://github.com/xS3Cx/AniketosHEN">
     <img src="https://img.shields.io/badge/Project-AniketosHEN-E10E26?style=for-the-badge&logo=playstation&logoColor=111111" alt="AniketosHEN" />
@@ -27,7 +33,7 @@
 ```text
 Andrew-dll / Andriushka.exe
 > PS5 exploit development and reverse engineering
-> WebKit userland research on firmware 13.60 to 14.40
+> WebKit userland research on firmware 13.60 to 14.42
 > Low-level systems, debugging and custom tooling
 > Discord plugins and translation tooling
 ```
@@ -83,10 +89,9 @@ C, C++, Rust and Python tooling for networking, payload handling and automation 
 </tr>
 </thead>
 <tbody>
-
 <tr>
 <td>
-  <a href="https://github.com/Andrew-dll/galberik-userland"><b>galberik-userland</b></a>
+  <a href="https://github.com/Andrew-dll/galberik-userland"><b>galberik</b></a>
 </td>
 <td>
   Userland-only WebKit exploit for the PS5 User's Guide WebView on firmware 13.60 through 14.40, with firmware-specific offsets and heap calibrations.
@@ -102,7 +107,23 @@ C, C++, Rust and Python tooling for networking, payload handling and automation 
 
 <tr>
 <td>
-  <a href="https://github.com/Andrew-dll/AniketosHEN_2.0"><b>AniketosHEN</b></a>
+  <a href="https://github.com/Andrew-dll/galberik-userland-2.0"><b>galberik 2.0</b></a>
+</td>
+<td>
+  Userland-only WebKit exploit for the PS5 User's Guide WebView on firmware 13.60 through 14.42, with automatic calibration, clean-return ROP and a notification PoC.
+</td>
+<td align="center">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111111" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+</td>
+<td align="center">
+  <img src="https://img.shields.io/badge/PS5_Exploit-E10E26?style=flat-square&labelColor=111111" />
+</td>
+</tr>
+
+<tr>
+<td>
+  <a href="https://github.com/xS3Cx/AniketosHEN"><b>AniketosHEN</b></a>
 </td>
 <td>
   All-in-one PS5 HEN and Toolbox. Contributor on HEN Update Manager, Y2JB Launcher, Connect, Payload Manager and related features.
@@ -115,6 +136,20 @@ C, C++, Rust and Python tooling for networking, payload handling and automation 
 </td>
 </tr>
 
+<tr>
+<td>
+  <a href="https://github.com/Andrew-dll/AniketosHEN_2.0"><b>AniketosHEN 2.0</b></a>
+</td>
+<td>
+  AniketosHEN 2.1 — all-in-one PS5 HEN and Toolbox. Contributor on HEN Update Manager, Y2JB Launcher, Connect, Payload Manager and related features.
+</td>
+<td align="center">
+  <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" />
+</td>
+<td align="center">
+  <img src="https://img.shields.io/badge/PS5_HEN-E10E26?style=flat-square&labelColor=111111" />
+</td>
+</tr>
 </tbody>
 </table>
 
