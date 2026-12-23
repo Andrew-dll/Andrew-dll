@@ -204,8 +204,8 @@ C, C++, Rust and Python tooling for networking, payload handling and automation 
 
 <div align="center">
 
-### `> find the flaw, keep the process alive.`
+### `> find the flaw, file the duplicate.`
 
-<sub>PlayStation research, from memory corruption to clean return.</sub>
+<sub>PlayStation research — already reported on HackerOne.</sub>
 
 </div>
