@@ -8,18 +8,6 @@
   <a href="https://github.com/Andrew-dll">
     <img src="https://img.shields.io/badge/GitHub-Andrew--dll-111111?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
-  <a href="https://github.com/Andrew-dll/galberik-userland">
-    <img src="https://img.shields.io/badge/Project-galberik-E10E26?style=for-the-badge&logo=playstation&logoColor=111111" alt="galberik" />
-  </a>
-  <a href="https://github.com/Andrew-dll/galberik-userland-2.0">
-    <img src="https://img.shields.io/badge/Project-galberik%202.0-E10E26?style=for-the-badge&logo=playstation&logoColor=111111" alt="galberik 2.0" />
-  </a>
-  <a href="https://github.com/xS3Cx/AniketosHEN">
-    <img src="https://img.shields.io/badge/Project-AniketosHEN-E10E26?style=for-the-badge&logo=playstation&logoColor=111111" alt="AniketosHEN" />
-  </a>
-  <a href="https://github.com/Andrew-dll/aniketos-setup">
-    <img src="https://img.shields.io/badge/Project-Aniketos%20Setup-E10E26?style=for-the-badge&logo=playstation&logoColor=111111" alt="Aniketos Setup" />
-  </a>
 </p>
 
 <img src="https://komarev.com/ghpvc/?username=Andrew-dll&style=flat-square&color=E10E26&label=PROFILE+VIEWS" alt="Profile views" />
